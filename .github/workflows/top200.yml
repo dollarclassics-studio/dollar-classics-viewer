@@ -1,0 +1,17 @@
+name: build-top200-feed
+on:
+  workflow_dispatch:
+  push:
+    paths: ['feeds/top200-candidates.txt', 'tools/top200.py', '.github/workflows/top200.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q aiohttp && python tools/top200.py | tee feeds/top200-log.txt
+      - run: |
+          git config user.name "Dollar Classics"; git config user.email "info@dollarclassics.com"
+          git add feeds && git commit -qm "Top 200 books with 4+ photos in Google feed" && git push

@@ -6,7 +6,7 @@ Browse the library: https://books.dollarclassics.com
 
 ## Get the books
 
-- [Unlimited Pass: the whole library ($19.75)](https://dollarclassics.com/b/wxOtc)
+- [Unlimited Pass: the whole library ($29)](https://dollarclassics.com/b/wxOtc)
 - [Starter Pack: 12 great books ($9)](https://dollarclassics.com/b/W2V1D)
 - [12 Great Novels](https://dollarclassics.com/b/iXhyr)
 - [12 Children's Classics](https://dollarclassics.com/b/W7Z45)
